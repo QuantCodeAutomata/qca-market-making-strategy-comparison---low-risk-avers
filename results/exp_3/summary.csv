@@ -1,0 +1,3 @@
+strategy,mean_profit,std_profit,mean_final_inventory,std_final_inventory,mean_trades,n_paths
+Inventory-Aware,23.244558846637023,4.717326096083245,0.0,1.9286574915520174,129.72,1000
+Symmetric,68.11137678401381,14.388659218511071,-0.024,9.04307476476896,118.4,1000
